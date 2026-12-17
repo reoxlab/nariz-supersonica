@@ -1,0 +1,13 @@
+[graphify extract] scanning /home/rixuko/nariz-supersonica
+[graphify extract] --code-only: skipping 6 non-code file(s) (3 docs, 0 papers, 3 images) — no LLM extraction
+[graphify extract] found 8 code, 0 docs, 0 papers, 0 images
+[graphify extract] 20 path(s) ignored by ignore rules (pruned directories count once): 'casos/puntiaguda/0.003/', 'casos/puntiaguda/constant/polyMesh/', 'casos/puntiaguda/log.checkMesh' (+17 more)
+[graphify extract] Review ignore rules if source is missing; --no-gitignore bypasses VCS ignore rules only; .graphifyignore and --exclude still apply.
+[graphify extract] 23 file(s) not classified (no supported extension or shebang), skipped: .gitignore, T, U, controlDict, decomposeParDict, fvSchemes (+17 more)
+[graphify extract] warning: 23 of 38 files seen (61%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+[graphify extract] 1 audio/video file(s) detected but not extracted (headless extract has no transcription step)
+[graphify extract] AST extraction on 8 code files...
+  AST cache: 0/8 files served from cache (0%); 8 to extract
+[graphify extract] wrote /home/rixuko/nariz-supersonica/graphify-out/graph.json: 112 nodes, 184 edges, 13 communities
+[graphify extract] wrote /home/rixuko/nariz-supersonica/graphify-out/.graphify_analysis.json
+[graphify extract] next: run `graphify cluster-only /home/rixuko/nariz-supersonica` to generate GRAPH_REPORT.md and name communities

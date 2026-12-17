@@ -1,0 +1,43 @@
+FoamFile
+{
+    format ascii;
+    class volVectorField;
+    location "0";
+    object U;
+}
+dimensions [velocity];
+internalField uniform (680.4225 0 0);
+boundaryField
+{
+    entrada
+    {
+        type fixedValue;
+        value uniform (680.4225 0 0);
+    }
+    salida
+    {
+        type inletOutlet;
+        inletValue uniform (680.4225 0 0);
+        value uniform (680.4225 0 0);
+    }
+    superior
+    {
+        type inletOutlet;
+        inletValue uniform (680.4225 0 0);
+        value uniform (680.4225 0 0);
+    }
+    inferior
+    {
+        type inletOutlet;
+        inletValue uniform (680.4225 0 0);
+        value uniform (680.4225 0 0);
+    }
+    nariz
+    {
+        type slip;
+    }
+    frenteFondo
+    {
+        type empty;
+    }
+}

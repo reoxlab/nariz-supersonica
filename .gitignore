@@ -1,0 +1,10 @@
+casos/*/processor*/
+casos/*/constant/polyMesh/
+casos/*/0.[0-9]*/
+casos/*/log.*
+casos/*/nariz.msh
+casos/*/postProcessing/
+resultados/campos.npz
+graphify-out/
+__pycache__/
+*.wav

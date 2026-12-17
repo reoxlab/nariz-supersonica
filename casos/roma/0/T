@@ -1,0 +1,43 @@
+FoamFile
+{
+    format ascii;
+    class volScalarField;
+    location "0";
+    object T;
+}
+dimensions [temperature];
+internalField uniform 288.0;
+boundaryField
+{
+    entrada
+    {
+        type fixedValue;
+        value uniform 288.0;
+    }
+    salida
+    {
+        type inletOutlet;
+        inletValue uniform 288.0;
+        value uniform 288.0;
+    }
+    superior
+    {
+        type inletOutlet;
+        inletValue uniform 288.0;
+        value uniform 288.0;
+    }
+    inferior
+    {
+        type inletOutlet;
+        inletValue uniform 288.0;
+        value uniform 288.0;
+    }
+    nariz
+    {
+        type zeroGradient;
+    }
+    frenteFondo
+    {
+        type empty;
+    }
+}
